@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<body>
+<button onclick="navigator.geolocation.getCurrentPosition(
+  pos => alert('Lat:' + pos.coords.latitude + '\\nLon:' + pos.coords.longitude),
+  e => alert('Error: ' + e.message)
+)">
+  Ver mi ubicación
+</button>
+</body>
+</html>
